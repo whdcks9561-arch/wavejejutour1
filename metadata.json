@@ -1,0 +1,5 @@
+{
+  "name": "주식회사 일삶쉼 관광지 챗봇",
+  "description": "AI assistant for Jeju tourist attraction prices based on Excel data.",
+  "requestFramePermissions": []
+}
